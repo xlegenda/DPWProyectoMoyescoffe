@@ -1,0 +1,46 @@
+﻿body {
+  margin: 0;
+}
+
+body > header {
+  background: #0E1821;
+  border-bottom: 5px solid #4E1702;
+  padding: 22px 5%;
+}
+
+body > header nav {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+body > header nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-family: Georgia, serif;
+  font-size: 16px;
+  padding: 8px 10px;
+}
+
+nav .active {
+  color: #9A5327;
+  border-bottom: 4px solid #9A5327;
+}
+
+.brand {
+  margin-right: auto;
+  color: #9A5327;
+  font-family: Georgia, serif;
+  font-size: 30px;
+  font-weight: bold;
+  letter-spacing: 8px;
+  text-decoration: none;
+}
+
+footer {
+  padding: 16px;
+}
+
