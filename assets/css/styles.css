@@ -282,6 +282,7 @@ footer{
     border-radius: 50px 50px 0 0
 }
 
+<<<<<<< HEAD
 footer a{
     color: #c98f4a
 }
@@ -302,3 +303,112 @@ footer a{
     }
 }
 
+=======
+/* ================= SECCIÓN NOSOTROS ================= */
+
+.nosotros-seccion {
+    background-color: #F8F5F0;
+    padding: 70px 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nosotros-contenedor {
+    max-width: 1180px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+/* Marco de la imagen izquierda */
+.nosotros-imagen-marco {
+    flex: 1 1 380px;
+    max-width: 440px;
+    height: 460px;
+    background-color: #143845;
+    border: 14px solid #945826;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.nosotros-imagen-marco img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Contenido derecho */
+.nosotros-contenido {
+    flex: 1 1 500px;
+}
+
+.subtitulo-nosotros {
+    display: block;
+    color: #C78E49;
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.nosotros-contenido h1 {
+    color: #5A1D00;
+    font-family: Georgia, serif;
+    font-size: 44px;
+    margin: 0 0 22px 0;
+}
+
+.historia-texto {
+    color: #8c5326;
+    font-size: 17px;
+    line-height: 1.65;
+    margin-bottom: 40px;
+}
+
+/* Fila de 3 tarjetas inferiores */
+.nosotros-pilares {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.pilar-card {
+    background-color: #ffffff;
+    border: 1px solid #d5c6b1;
+    border-radius: 10px;
+    padding: 22px 18px;
+    flex: 1 1 160px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+}
+
+.pilar-icono {
+    width: 42px;
+    height: 42px;
+    background-color: #C78E49;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.pilar-card h3 {
+    color: #5A1D00;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    margin: 0 0 8px 0;
+}
+
+.pilar-card p {
+    color: #8c5326;
+    font-size: 14px;
+    line-height: 1.45;
+    margin: 0;
+}
+>>>>>>> 38d45733892c05107c926be9d479d4343a903aa7
