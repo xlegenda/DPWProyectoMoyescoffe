@@ -1,108 +1,98 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cafés clásicos y especiales de Moyes Coffee con sus precios.">
     <title>Cafés | Moyes Coffee</title>
     <link rel="stylesheet" href="../assets/css/styles.css">
 </head>
+
 <body>
     <header>
         <nav>
-            <a class="brand" href="../Index.html">
-                <img src="../assets/img/logo moyes.jpeg" alt="Logo Moyes Coffee" class="logo-header">
-                <span>MOYES COFFEE</span></a>
-            <a href="../Index.html">Inicio</a>
-            <a class="active" href="menu.html">Menú</a>
-            <a href="nosotros.html">Nosotros</a>
-            <a href="galeria.html">Galería</a>
-            <a href="ubicacion.html">Ubicación</a>
-            <a href="contacto.html">Contacto</a>
+            <a class="brand" href="../Index.html"><img src="../assets/img/logo moyes.jpeg" alt="Logo de Moyes Coffee"><span>Moyes Coffee</span></a>
+            <a href="../Index.html">Inicio</a><a class="active" href="menu.html">Menú</a><a
+                href="nosotros.html">Nosotros</a><a href="galeria.html">Galería</a><a
+                href="ubicacion.html">Ubicación</a><a href="contacto.html">Contacto</a>
+            <a class="reservar" href="reservaciones.html">Reservar</a>
         </nav>
     </header>
-
     <main>
-        <section class="cafe-hero">
-            <img class="cafe-hero-image" src="../assets/img/cafe.jpg" alt="Taza de café">
-            <div class="cafe-hero-sombra"></div>
-            <div class="cafe-hero-content">
-                <p class="subtitulo">CAFÉ DE ESPECIALIDAD</p>
-                <h1>Nuestros Cafés</h1>
-                <p>Descubre nuestra selección de cafés preparados con granos
-                    seleccionados y el sabor característico de Moyes Coffee.</p>
+        <section class="hero small">
+            <img src="../assets/img/cafe.jpg" alt="Manos sosteniendo tazas de café en una mesa">
+            <div class="hero-text">
+                <h1>Nuestros cafés</h1>
+                <p>Preparados con granos seleccionados y el sabor de Moyes Coffee.</p>
             </div>
         </section>
-
-        <section class="cafe-menu">
-            <h2 class="subtitulo-cafe">Cafés Clásicos</h2>
-
-            <div class="cafe-grid">
-                <article class="cafe-card">
+        <section class="contenedor">
+            <h2>Cafés</h2>
+            <div class="grid">
+                <article class="card">
                     <h3>Espresso</h3>
-                    <p>Café concentrado con sabor intenso y aroma profundo.</p>
-                    <strong>L. 35</strong>
+                    <p>Café concentrado con sabor intenso.</p>
+                    <p class="precio">L. 35</p>
                 </article>
-
-                <article class="cafe-card">
+                <article class="card">
                     <h3>Americano</h3>
-                    <p>Espresso combinado con agua caliente para un sabor más suave.</p>
-                    <strong>L. 35</strong>
-                    <strong>L. 40</strong>
-                    <strong>L. 45</strong>
+                    <p>Espresso con agua caliente.</p>
+                    <p class="precio">L. 35 / L. 40 / L. 45</p>
                 </article>
-
-                <article class="cafe-card">
+                <article class="card">
                     <h3>Latte</h3>
                     <p>Espresso con leche vaporizada y suave espuma.</p>
-                    <strong>L. 65</strong>
+                    <p class="precio">L. 55 / L. 65</p>
                 </article>
-
-                <article class="cafe-card">
+                <article class="card">
                     <h3>Macchiato</h3>
-                    <p>Espresso acompañado con una ligera capa de espuma.</p>
-                    <strong>L. 45</strong>
+                    <p>Espresso con una ligera capa de espuma.</p>
+                    <p class="precio">L. 45</p>
                 </article>
-
-                <article class="cafe-card">
+                <article class="card">
                     <h3>Mocca</h3>
-                    <p>Combinación perfecta de café, chocolate y leche.</p>
-                    <strong>L. 70</strong>
+                    <p>Café, chocolate y leche.</p>
+                    <p class="precio">L. 60 / L. 70</p>
                 </article>
-
-                <article class="cafe-card">
+                <article class="card">
                     <h3>Cappuccino</h3>
-                    <p>Equilibrio ideal entre espresso, leche y espuma.</p>
-                    <strong>L. 60</strong>
+                    <p>Espresso, leche y espuma.</p>
+                    <p class="precio">L. 45 / L. 55 / L. 60</p>
                 </article>
-            </div>
-
-            <h2 class="subtitulo-cafe">Cafés Especiales</h2>
-
-            <div class="cafe-grid">
-                <article class="cafe-card">
-                    <h3>Café Irlandés</h3>
-                    <p>Una experiencia diferente para los amantes del café.</p>
-                    <strong>L. 85</strong>
-                </article>
-
-                <article class="cafe-card">
+                <article class="card">
                     <h3>Cardamomo</h3>
                     <p>Café con un toque aromático y especial.</p>
-                    <strong>L. 70</strong>
+                    <p class="precio">L. 70</p>
                 </article>
-
-                <article class="cafe-card">
-                    <h3>Café Baileys</h3>
-                    <p>Especialidad con un sabor distintivo.</p>
-                    <strong>L. 75</strong>
-                </article>
-            </div>
-            <div class="volver-menu">
-                <a href="menu.html">Volver al menú</a>
             </div>
         </section>
+        <section class="contenedor">
+            <h2>Café + Plus</h2>
+            <div class="grid">
+                <article class="card">
+                    <h3>Café Irlandés</h3>
+                    <p>Una experiencia diferente para los amantes del café.</p>
+                    <p class="precio">L. 85</p>
+                </article>
+                <article class="card">
+                    <h3>Café Baileys</h3>
+                    <p>Especialidad con un sabor distintivo.</p>
+                    <p class="precio">L. 85</p>
+                </article>
+            </div>
+            <p class="centro"><a class="btn oscuro" href="menu.html">Volver al menú</a></p>
+        </section>
     </main>
-
-    <footer>© 2026 Moyes Coffee - Café de especialidad. Todos los derechos reservados.</footer>
+    <footer>
+        <p>Colonia Jacobo, plaza Kelan, local #6 · WhatsApp +504 9770-6862</p>
+        <p><a href="https://www.instagram.com/moyescoffee" target="_blank" rel="noopener">Instagram</a> · <a
+                href="https://www.tiktok.com/@moyescoffee" target="_blank" rel="noopener">TikTok</a> · <a
+                href="https://www.facebook.com/profile.php?id=100088512444240" target="_blank"
+                rel="noopener">Facebook</a></p>
+        <p>© 2026 Moyes Coffee - El aroma que nos une. Todos los derechos reservados.</p>
+    </footer>
+    <script src="../assets/js/script.js"></script>
 </body>
+
 </html>
