@@ -1,0 +1,57 @@
+.quiz-seccion {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.quiz-subtitulo {
+    letter-spacing: 2px;
+    font-size: 0.85rem;
+    color: #8a5a3c;
+    margin-bottom: 0;
+}
+
+.quiz-caja {
+    background: #fff;
+    border-radius: 16px;
+    padding: 30px 25px;
+    margin-top: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.quiz-progreso {
+    color: #8a5a3c;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+.quiz-opciones {
+    display: grid;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.quiz-opciones button {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+}
+
+.quiz-resultado .emoji {
+    font-size: 4rem;
+    margin: 0;
+}
+
+.quiz-resultado strong {
+    display: block;
+    font-size: 1.3rem;
+    margin: 10px 0 20px;
+}
+
+.quiz-enlaces {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
