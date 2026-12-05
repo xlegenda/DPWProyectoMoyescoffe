@@ -50,13 +50,22 @@ nav{
 
 nav a{
     text-decoration: none;
-    color: #0E1821
+    color: #0E1821;
+    padding: 8px 12px;
+    border-radius: 20px;
+    transition: all 0.3s ease;
 }
 
-nav a:hover, nav .active{
-    color: #a65a2a
+nav a:hover{
+    background: rgba(201, 143, 74, 0.15);
+    color: #a65a2a;
 }
 
+nav .active{
+    color: #a65a2a;
+    font-weight: bold;
+    background: rgba(201, 143, 74, 0.2);
+}
 .brand{
     display: flex;
     align-items: center;
@@ -147,23 +156,30 @@ nav .reservar:hover{
     display: inline-block;
     background: #f8f1e5;
     color: #4c1803;
-    padding: 12px 28px;
-    border-radius: 30px;
+    padding: 14px 30px;
+    border-radius: 40px;
     text-decoration: none;
     font-weight: bold;
-    margin: 10px 10px 0 0
+    margin: 10px 10px 0 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
 }
 
 .btn:hover{
     background: #c98f4a;
-    color: #fff
+    color: #fff;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.20);
 }
 
 .btn.oscuro{
     background: #4c1803;
-    color: #fff
+    color: #fff;
 }
 
+.btn.oscuro:hover{
+    background: #a65a2a;
+}
 .btn.oscuro:hover{
     background: #a65a2a
 }
@@ -210,9 +226,50 @@ nav .reservar:hover{
     color: #c98f4a
 }
 
+.card.oscuro h2{
+    color: #c98f4a
+}
+
 .precio{
     color: #a65a2a;
     font-weight: bold
+}
+
+.menu-categorias{
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 5%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 24px
+}
+
+.categoria{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: #ecd3b0;
+    border-radius: 30px 16px 30px 16px;
+    padding: 24px
+}
+
+.categoria p{
+    flex: 1;
+    margin: 6px 0 18px
+}
+
+.categoria a{
+    display: inline-block;
+    background: #4c1803;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold
+}
+
+.categoria a:hover{
+    background: #a65a2a
 }
 
 .centro{
@@ -411,7 +468,7 @@ footer a{
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
 }
 
-.pilar-icono {
+.pilar-icono{
     width: 42px;
     height: 42px;
     background-color: #C78E49;
@@ -419,14 +476,14 @@ footer a{
     margin-bottom: 15px;
 }
 
-.pilar-card h3 {
+.pilar-card h3{
     color: #5A1D00;
     font-family: Georgia, serif;
     font-size: 17px;
     margin: 0 0 8px 0;
 }
 
-.pilar-card p {
+.pilar-card p{
     color: #8c5326;
     font-size: 14px;
     line-height: 1.45;

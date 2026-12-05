@@ -1,4 +1,3 @@
-// ===== PARTE A: Bebidas que se pueden recomendar =====
 const bebidas = {
     espresso: {
         nombre: "Espresso",
@@ -49,8 +48,6 @@ const bebidas = {
         texto: "Eres divertido y espontáneo. Con tus amigos, cualquier plan es una fiesta."
     }
 };
-
-// ===== PARTE B: Preguntas (cada opción suma puntos) =====
 const preguntas = [
     {
         texto: "¿Qué sabor prefieres?",
@@ -83,8 +80,6 @@ const preguntas = [
         ]
     }
 ];
-
-// ===== PARTE C: Lógica del quiz =====
 let preguntaActual = 0;
 let puntaje = {};
 
@@ -153,7 +148,7 @@ function mostrarResultado() {
             <p>${b.texto}</p>
             ${b.precio ? `<strong>${b.nombre}: ${b.precio}</strong>` : ""}
             <div class="quiz-enlaces">
-                <a class="btn" href="menu.html">Ver el menú</a>
+                <a class="btn" href="menu.html">Volver al menú</a>
                 <button type="button" id="repetir">Repetir el quiz</button>
             </div>
         </div>
