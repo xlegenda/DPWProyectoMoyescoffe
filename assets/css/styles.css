@@ -272,6 +272,28 @@ button:hover{
     font-weight: bold
 }
 
+.redes-sociales{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+/*botones de los enlaces */
+.redes-sociales a{
+    text-decoration: none;
+    background: #c98f4a;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.redes-sociales a:hover{
+    background: #a65a2a;
+    transform: translateY(-3px);
+}
 /*----------------*/
 footer{
     background: #0E1821;
@@ -282,7 +304,6 @@ footer{
     border-radius: 50px 50px 0 0
 }
 
-<<<<<<< HEAD
 footer a{
     color: #c98f4a
 }
@@ -303,7 +324,7 @@ footer a{
     }
 }
 
-=======
+
 /* ================= SECCIÓN NOSOTROS ================= */
 
 .nosotros-seccion {
@@ -411,4 +432,3 @@ footer a{
     line-height: 1.45;
     margin: 0;
 }
->>>>>>> 38d45733892c05107c926be9d479d4343a903aa7
