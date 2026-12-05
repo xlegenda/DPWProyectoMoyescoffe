@@ -11,6 +11,21 @@ document.addEventListener("DOMContentLoaded", function () {
         throw new Error("No se encontró el área de mensajes del formulario.");
     }
 
+    controls.forEach(function(control){
+    control.addEventListener("input", function(){
+        const field = control.closest(".campo");
+        field.classList.remove("error");
+        const error = field.querySelector(".errorList");
+        if(error){
+        error.remove();
+        }
+        control.removeAttribute("aria-invalid");
+        control.removeAttribute("aria-describedby");
+
+    });
+
+});
+
     form.addEventListener("submit", function (event) {
         event.preventDefault();
         let firstInvalidControl = null;
@@ -74,5 +89,8 @@ document.addEventListener("DOMContentLoaded", function () {
 
         status.classList.add("exito");
         status.textContent = "¡Gracias por tu reservación, te esperamos!";
+        
     });
+
+    
 });

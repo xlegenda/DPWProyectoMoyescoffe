@@ -338,8 +338,25 @@ input, select, textarea{
 .exito{
     color: #143845;
     font-weight: bold;
+    text-align: center;
+    animation: aparecer 0.5s ease;
 }
 
+
+input:focus, select:focus{
+    outline: none;
+    border-color: #a65a2a;
+    box-shadow: 0 0 8px rgba(166, 90, 42, 0.3);
+    transition: 0.3s;
+}
+
+.campo.error input, .campo.error select{
+    border-color: #b00020;
+}
+
+.campo.error{
+    animation: temblar 0.3s;
+}
 /*botones de los enlaces */
 .redes-sociales a{
     text-decoration: none;
@@ -369,6 +386,62 @@ footer a{
     color: #c98f4a
 }
 /*-------------------------------*/
+
+.loader{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(248,241,229,0.95);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+.loader.hidden{
+    display: none;
+}
+
+.spinner{
+    width: 60px;
+    height: 60px;
+    border: 6px solid #e0c7a3;
+    border-top: 6px solid #4c1803;
+    border-radius: 50%;
+    animation: girar 1s linear infinite;
+}
+
+/*animaciones*/
+@keyframes temblar{
+    0%{transform:translateX(0);}
+    25%{transform:translateX(-4px);}
+    50%{transform:translateX(4px);}
+    75%{transform:translateX(-4px);}
+    100%{transform:translateX(0);}
+}
+
+@keyframes aparecer{
+    from{
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to{
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+@keyframes girar{
+    from{
+        transform: rotate(0deg);
+    }
+
+    to{
+        transform: rotate(360deg);
+    }
+}
 
 /*area de responsive*/
 @media(max-width:700px) {
