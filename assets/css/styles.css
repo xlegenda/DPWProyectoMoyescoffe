@@ -101,10 +101,9 @@ nav .reservar:hover{
     position: relative;
     min-height: 520px;
     display: flex;
-    align-items: center 30;
+    align-items: center;
     color: #fff;
-    overflow: hidden;
-    
+    overflow: hidden
 }
 
 .hero.small{
@@ -180,9 +179,6 @@ nav .reservar:hover{
 .btn.oscuro:hover{
     background: #a65a2a;
 }
-.btn.oscuro:hover{
-    background: #a65a2a
-}
 
 .contenedor{
     max-width: 1100px;
@@ -213,6 +209,10 @@ nav .reservar:hover{
     margin-bottom: 12px
 }
 
+.card.hot img, .card.chai img, .card.pinol img{
+    object-position: center
+}
+
 .card p{
     margin: 6px 0
 }
@@ -228,11 +228,6 @@ nav .reservar:hover{
 
 .card.oscuro h2{
     color: #c98f4a
-}
-
-.precio{
-    color: #a65a2a;
-    font-weight: bold
 }
 
 .menu-categorias{
@@ -276,34 +271,6 @@ nav .reservar:hover{
     text-align: center
 }
 
-.galeria{
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 16px
-}
-
-.galeria img{
-    width: 100%;
-    height: 240px;
-    object-fit: cover;
-    border-radius: 30px
-}
-
-form{
-    max-width: 600px;
-    margin: 20px auto;
-    display: grid;
-    gap: 10px
-}
-
-input, textarea, select{
-    padding: 12px;
-    border: 2px solid #c98f4a;
-    border-radius: 15px;
-    font: inherit;
-    background: #fff
-}
-
 button{
     background: #4c1803;
     color: #fff;
@@ -317,16 +284,6 @@ button{
 
 button:hover{
     background: #a65a2a
-}
-
-.error{
-    color: #b00020;
-    font-weight: bold
-}
-
-.exito{
-    color: #143845;
-    font-weight: bold
 }
 
 .redes-sociales{
@@ -379,113 +336,4 @@ footer a{
     nav{
         justify-content: center
     }
-}
-
-
-/* ================= SECCIÓN NOSOTROS ================= */
-
-.nosotros-seccion {
-    background-color: #F8F5F0;
-    padding: 70px 5%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.nosotros-contenedor {
-    max-width: 1180px;
-    width: 100%;
-    display: flex;
-    align-items: center;
-    gap: 60px;
-    flex-wrap: wrap;
-}
-
-/* Marco de la imagen izquierda */
-.nosotros-imagen-marco {
-    flex: 1 1 380px;
-    max-width: 440px;
-    height: 460px;
-    background-color: #143845;
-    border: 14px solid #945826;
-    border-radius: 14px;
-    overflow: hidden;
-    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.12);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.nosotros-imagen-marco img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-/* Contenido derecho */
-.nosotros-contenido {
-    flex: 1 1 500px;
-}
-
-.subtitulo-nosotros {
-    display: block;
-    color: #C78E49;
-    font-family: Georgia, serif;
-    font-size: 14px;
-    font-weight: bold;
-    letter-spacing: 3px;
-    margin-bottom: 10px;
-    text-transform: uppercase;
-}
-
-.nosotros-contenido h1 {
-    color: #5A1D00;
-    font-family: Georgia, serif;
-    font-size: 44px;
-    margin: 0 0 22px 0;
-}
-
-.historia-texto {
-    color: #8c5326;
-    font-size: 17px;
-    line-height: 1.65;
-    margin-bottom: 40px;
-}
-
-/* Fila de 3 tarjetas inferiores */
-.nosotros-pilares {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.pilar-card {
-    background-color: #ffffff;
-    border: 1px solid #d5c6b1;
-    border-radius: 10px;
-    padding: 22px 18px;
-    flex: 1 1 160px;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
-}
-
-.pilar-icono{
-    width: 42px;
-    height: 42px;
-    background-color: #C78E49;
-    border-radius: 50%;
-    margin-bottom: 15px;
-}
-
-.pilar-card h3{
-    color: #5A1D00;
-    font-family: Georgia, serif;
-    font-size: 17px;
-    margin: 0 0 8px 0;
-}
-
-.pilar-card p{
-    color: #8c5326;
-    font-size: 14px;
-    line-height: 1.45;
-    margin: 0;
 }
