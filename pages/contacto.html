@@ -1,27 +1,81 @@
 ﻿<!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Escríbenos a Moyes Coffee por WhatsApp, redes sociales o con el formulario.">
   <title>Contacto | Moyes Coffee</title>
   <link rel="stylesheet" href="../assets/css/styles.css">
 </head>
+
 <body>
   <header>
     <nav>
-      <a class="brand" href="../Index.html">MOYES COFFEE</a>
+      <a class="brand" href="../Index.html">
+        <img src="../assets/img/logo moyes.jpeg" alt="Logo de Moyes Coffee"><span>Moyes Coffee</span></a>
       <a href="../Index.html">Inicio</a>
       <a href="menu.html">Menú</a>
       <a href="nosotros.html">Nosotros</a>
+      <a href="galeria.html">Galería</a>
       <a href="ubicacion.html">Ubicación</a>
       <a class="active" href="contacto.html">Contacto</a>
+      <a class="reservar" href="reservaciones.html">Reservar</a>
     </nav>
   </header>
+  <main>
+    <section class="hero small">
+      <img src="../assets/img/cafe.jpg" alt="Manos sosteniendo tazas de café en una mesa">
+      <div class="hero-text">
+        <h1>Contacto</h1>
+        <p>Contanos qué necesitas.</p>
+      </div>
+    </section>
+    <section class="contenedor">
+      <h2>Encontranos</h2>
+      <div class="grid">
+        <article class="card oscuro">
+          <h3>Dirección</h3>
+          <p>Colonia Jacobo, en plaza Kelan, local #6</p>
+        </article>
+        <article class="card oscuro">
+          <h3>Horario</h3>
+          <p>Lunes a viernes: 8:00 am a 8:00 pm</p>
+          <p>Sábado: 8:00 am a 7:00 pm</p>
+        </article>
+        <article class="card oscuro">
+          <h3>WhatsApp</h3>
+          <p><a class="btn" href="https://wa.me/50497706862" target="_blank" rel="noopener">+504 9770-6862</a></p>
+        </article>
+      </div>
+    </section>
+    <section class="contenedor">
+      <h2>Seguínos en nustras redes sociales</h2>
+      <p class="centro"><a class="btn oscuro" href="https://www.instagram.com/moyescoffee" target="_blank" rel="noopener">Instagram</a>
+          <a class="btn oscuro" href="https://www.tiktok.com/@moyescoffee" target="_blank" rel="noopener">TikTok</a>
+          <a class="btn oscuro" href="https://www.facebook.com/profile.php?id=100088512444240"
+          target="_blank" rel="noopener">Facebook</a></p>
+    </section>
+    <section class="contenedor">
+      <h2>Envianos un mensaje</h2>
+      <form>
+        <label for="nombre">Nombre</label>
+        <input type="text" id="nombre" required>
 
-  <main></main>
-
-  <footer>© 2026 Moyes Coffee. Todos los derechos reservados.</footer>
+        <label for="correo">Correo</label>
+        <input type="email" id="correo" required>
+        <label for="texto">Mensaje</label>
+        <textarea id="texto" rows="5" required></textarea>
+        
+        <button type="submit">Enviar</button>
+        <p id="mensaje"></p>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Moyes Coffee - El aroma que nos une. Todos los derechos reservados.</p>
+  </footer>
+  <script src="../assets/js/script.js"></script>
 </body>
+
 </html>
-
-

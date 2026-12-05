@@ -36,8 +36,10 @@ h2{
 
 header{
     background: #f8f1e5;
-    padding: 14px 5%;
-    border-bottom: 3px dashed #c98f4a
+    border-radius: 15px;
+    margin: 10px 15px 0;
+    padding: 20px;
+    border-bottom:none
 }
 
 nav{
@@ -58,8 +60,8 @@ nav a{
 }
 
 nav a:hover{
-    background: rgba(201, 143, 74, 0.15);
     color: #a65a2a;
+    background: rgba(201,143,74,0.15);
 }
 
 nav .active{
@@ -104,7 +106,9 @@ nav .reservar:hover{
     display: flex;
     align-items: center;
     color: #fff;
+    border-radius: 15px;
     overflow: hidden
+
 }
 
 .hero.small{
@@ -196,6 +200,7 @@ nav .reservar:hover{
 
 .card{
     background: #ecd3b0;
+    transition: all 0.3s ease;
     border-radius: 40px 20px 40px 20px;
     padding: 20px;
     text-align: center
@@ -221,6 +226,7 @@ nav .reservar:hover{
 .card p{
     margin: 6px 0
 }
+
 
 .card.oscuro{
     background: #143845;
@@ -251,6 +257,17 @@ nav .reservar:hover{
     background: #ecd3b0;
     border-radius: 30px 16px 30px 16px;
     padding: 24px
+}
+
+.pagina-inicio .card,
+.pagina-menu .categoria{
+    transition: transform 0.3s ease, box-shadow 0.3s ease
+}
+
+.pagina-inicio .card:hover,
+.pagina-menu .categoria:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(14, 24, 33, 0.18)
 }
 
 .categoria p{
@@ -434,12 +451,20 @@ footer a{
     }
 }
 @keyframes girar{
-    from{
-        transform: rotate(0deg);
+    0% {
+        transform: rotate(0deg) scale(1);
     }
-
-    to{
-        transform: rotate(360deg);
+    25% {
+        transform: rotate(90deg) scale(0.5);;
+    }
+    50% {
+        transform: rotate(180deg) scale(1); ;
+    }
+    75% {
+        transform: rotate(270deg) scale(1.5);;
+    }
+    100% {
+        transform: rotate(360deg) scale(1);;
     }
 }
 
