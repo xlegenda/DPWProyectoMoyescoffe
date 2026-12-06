@@ -216,13 +216,18 @@ nav .reservar:hover{
     margin-bottom: 12px;
 }
 
+.card.granizado img{
+    object-position: center 70%;
+}
+
+.card.cafe-plus img{
+    object-position: center 30%;
+}
+
 .card.macchiato img{
     object-fit: cover;
     object-position: center 80%;
 }
-
-
-
 
 .card.hot img, .card.chai img, .card.pinol img{
     object-position: center
@@ -272,13 +277,11 @@ nav .reservar:hover{
     padding: 24px
 }
 
-.pagina-inicio .card,
-.pagina-menu .categoria{
+.pagina-inicio .card, .pagina-menu .categoria{
     transition: transform 0.3s ease, box-shadow 0.3s ease
 }
 
-.pagina-inicio .card:hover,
-.pagina-menu .categoria:hover{
+.pagina-inicio .card:hover, .pagina-menu .categoria:hover{
     transform: translateY(-6px);
     box-shadow: 0 12px 24px rgba(14, 24, 33, 0.18)
 }
