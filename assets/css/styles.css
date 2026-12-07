@@ -229,6 +229,15 @@ nav .reservar:hover{
     object-position: center 80%;
 }
 
+.card.chocolate img, .card.mocca-blanco img{
+    object-position: center 30%;
+}
+
+.card.caramelo img{
+    object-fit: cover;
+    object-position: center 40%;
+}
+
 .card.hot img, .card.chai img, .card.pinol img{
     object-position: center
 }
