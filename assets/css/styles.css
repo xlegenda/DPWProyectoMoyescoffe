@@ -666,6 +666,7 @@ footer a{
     }
 }
 
+/*para telefonos*/
 @media(max-width:700px) {
     header{
         margin: 8px 8px 0;
@@ -762,76 +763,7 @@ footer a{
     }
 }
 
-@media(max-width:420px) {
-    header{
-        margin: 6px 6px 0;
-        padding: 12px 8px
-    }
-
-    nav a{
-        padding: 7px 8px;
-        font-size: 14px
-    }
-
-    .brand{
-        font-size: 21px
-    }
-
-    .brand img{
-        width: 44px;
-        height: 44px
-    }
-
-    .hero{
-        min-height: 390px
-    }
-
-    .hero.small{
-        min-height: 240px
-    }
-
-    .hero h1{
-        font-size: 34px
-    }
-
-    .hero p{
-        font-size: 15px
-    }
-
-    h2{
-        font-size: 27px
-    }
-
-    .contenedor, .menu-categorias{
-        padding-top: 30px
-    }
-
-    .grid, .galeria, .galeria-categoria-grid, .menu-categorias{
-        gap: 14px
-    }
-
-    .card img{
-        height: 165px
-    }
-
-    .galeria img, .galeria-item img{
-        height: 180px
-    }
-
-    .galeria-preview-cerrar{
-        width: 38px;
-        height: 38px
-    }
-
-    .redes-sociales{
-        gap: 8px
-    }
-
-    footer{
-        font-size: 14px
-    }
-}
-
+/*para pantallas mayores de 700*/
 @media(min-width:1025px) {
     .contenedor, .menu-categorias, nav, .hero-text{
         max-width: 1120px
