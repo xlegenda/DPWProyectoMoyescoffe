@@ -535,6 +535,58 @@ input:focus, select:focus, textarea:focus{
     background: #a65a2a;
     transform: translateY(-3px);
 }
+
+.redes-sociales a.icono-social{
+    width: 52px;
+    height: 52px;
+    padding: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: transparent;
+}
+
+.redes-sociales a.icono-social img{
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.redes-sociales a.icono-social:hover{
+    background: transparent;
+}
+
+a.icono-social{
+    width: 52px;
+    height: 52px;
+    padding: 6px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: transparent;
+    text-decoration: none;
+    vertical-align: middle;
+    transition: 0.3s;
+}
+
+a.icono-social:hover{
+    background: transparent;
+    transform: translateY(-3px);
+}
+
+a.icono-social img{
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+a.icono-social img[src*="medios-de-comunicacion-social.png"]{
+    width: 50px;
+    height: 50px;
+}
+
 /*----------------*/
 footer{
     background: #0E1821;
