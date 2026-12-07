@@ -520,21 +520,7 @@ input:focus, select:focus, textarea:focus{
 .campo.error{
     animation: temblar 0.3s;
 }
-/*botones de los enlaces */
-.redes-sociales a{
-    text-decoration: none;
-    background: #c98f4a;
-    color: white;
-    padding: 10px 20px;
-    border-radius: 25px;
-    font-weight: bold;
-    transition: 0.3s;
-}
-
-.redes-sociales a:hover{
-    background: #a65a2a;
-    transform: translateY(-3px);
-}
+/*botones de los enlaces y area del pie de la pagina*/
 
 .redes-sociales a.icono-social{
     width: 52px;
@@ -587,7 +573,6 @@ a.icono-social img[src*="medios-de-comunicacion-social.png"]{
     height: 50px;
 }
 
-/*----------------*/
 footer{
     background: #0E1821;
     color: #f8f1e5;
@@ -627,7 +612,7 @@ footer a{
     border-radius: 50%;
     animation: girar 1s linear infinite;
 }
-
+/*---------------------------------------------------*/
 /*animaciones*/
 @keyframes temblar{
     0%{transform:translateX(0);}
@@ -665,20 +650,190 @@ footer a{
         transform: rotate(360deg) scale(1);
     }
 }
-
-/*area de responsive*/
-@media(max-width:700px) {
-    .hero h1{
-        font-size: 40px
+/*--------------------------------------------------------*/
+/*area del responsive*/
+@media(min-width:700px) and (max-width:1024px) {
+    nav{
+        justify-content: center;
+        gap: 8px
     }
 
     .brand{
         width: 100%;
+        flex: 0 0 100%;
         justify-content: center;
         margin-right: 0
     }
+}
 
+@media(max-width:700px) {
+    header{
+        margin: 8px 8px 0;
+        padding: 14px 10px
+    }
     nav{
-        justify-content: center
+        justify-content: center;
+        gap: 6px
+    }
+    nav a{
+        padding: 7px 9px;
+        font-size: 15px
+    }
+    .brand{
+        width: 100%;
+        flex: 0 0 100%;
+        justify-content: center;
+        margin-right: 0;
+        font-size: 24px
+    }
+    .brand img{
+        width: 48px;
+        height: 48px
+    }
+    .hero{
+        min-height: 440px;
+        border-radius: 12px
+    }
+    .hero.small{
+        min-height: 260px
+    }
+    .hero-text{
+        padding: 32px 6%
+    }
+    .hero h1{
+        font-size: clamp(36px, 8vw, 48px)
+    }
+
+    .hero p{
+        font-size: 16px
+    }
+
+    h2{
+        font-size: 30px
+    }
+
+    .contenedor{
+        padding: 36px 5% 8px
+    }
+
+    .menu-categorias{
+        padding: 36px 5%
+    }
+
+    .grid, .galeria, .galeria-categoria-grid, .menu-categorias{
+        gap: 16px
+    }
+
+    .card{
+        padding: 18px;
+        border-radius: 28px 16px
+    }
+
+    .card img{
+        height: 180px
+    }
+
+    .galeria img, .galeria-item img{
+        height: 200px
+    }
+
+    .galeria-categoria h3{
+        font-size: 24px
+    }
+
+    .galeria-preview{
+        width: calc(100vw - 20px);
+        padding: 48px 12px 12px
+    }
+
+    form{
+        margin: 24px auto;
+        gap: 14px
+    }
+
+    footer{
+        margin-top: 36px;
+        padding: 26px 5%;
+        border-radius: 32px 32px 0 0
+    }
+
+    .redes-sociales{
+        gap: 10px
+    }
+}
+
+@media(max-width:420px) {
+    header{
+        margin: 6px 6px 0;
+        padding: 12px 8px
+    }
+
+    nav a{
+        padding: 7px 8px;
+        font-size: 14px
+    }
+
+    .brand{
+        font-size: 21px
+    }
+
+    .brand img{
+        width: 44px;
+        height: 44px
+    }
+
+    .hero{
+        min-height: 390px
+    }
+
+    .hero.small{
+        min-height: 240px
+    }
+
+    .hero h1{
+        font-size: 34px
+    }
+
+    .hero p{
+        font-size: 15px
+    }
+
+    h2{
+        font-size: 27px
+    }
+
+    .contenedor, .menu-categorias{
+        padding-top: 30px
+    }
+
+    .grid, .galeria, .galeria-categoria-grid, .menu-categorias{
+        gap: 14px
+    }
+
+    .card img{
+        height: 165px
+    }
+
+    .galeria img, .galeria-item img{
+        height: 180px
+    }
+
+    .galeria-preview-cerrar{
+        width: 38px;
+        height: 38px
+    }
+
+    .redes-sociales{
+        gap: 8px
+    }
+
+    footer{
+        font-size: 14px
+    }
+}
+
+@media(min-width:1025px) {
+    .contenedor, .menu-categorias, nav, .hero-text{
+        max-width: 1120px
     }
 }
